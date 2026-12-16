@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Viguo</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+  <header class="site-header"><a class="logo" href="index.html">VIGUO<span>.</span></a><nav><a href="index.html">View website</a></nav></header>
+  <main class="dashboard section">
+    <p class="eyebrow">ADMINISTRATION</p><h1>Enquiry dashboard</h1>
+    <p class="dashboard-intro">View and manage enquiries submitted through the website on this browser.</p>
+    <div class="stats"><div class="stat-card"><span>Total enquiries</span><strong id="totalCount">0</strong></div><div class="stat-card"><span>Web design</span><strong id="designCount">0</strong></div><div class="stat-card"><span>Web development</span><strong id="developmentCount">0</strong></div></div>
+    <div class="table-heading"><h2>Customer enquiries</h2><button class="clear-button" id="clearButton">Clear all</button></div>
+    <div id="enquiryList" class="enquiry-list"></div>
+    <p class="notice">Demo limitation: this dashboard uses browser localStorage. Data is stored only in this browser and is not protected by a real login or online database.</p>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

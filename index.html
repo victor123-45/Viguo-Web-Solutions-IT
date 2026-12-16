@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Viguo Web Solutions builds beautiful websites and digital experiences that help businesses grow.">
+    <title>Viguo Web Solutions | Digital Experiences That Grow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .account-link {
+            color: #a78bfa;
+        }
+
+        .auth-required {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(167,139,250,0.25);
+            border-radius: 20px;
+            padding: 40px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .lock-icon {
+            width: 75px;
+            height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            border-radius: 50%;
+            background: rgba(139,92,246,0.15);
+            margin-bottom: 22px;
+        }
+
+        .auth-required h3 {
+            font-size: 28px;
+            margin: 15px 0;
+        }
+
+        .auth-required > p {
+            color: #aaa;
+            line-height: 1.7;
+            max-width: 360px;
+            margin-bottom: 25px;
+        }
+
+        .login-prompt {
+            margin-top: 25px !important;
+            font-size: 14px;
+        }
+
+        .login-prompt a {
+            color: #a78bfa;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .login-prompt a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-form[hidden] {
+            display: none !important;
+        }
+
+        @media(max-width: 768px) {
+            .auth-required {
+                padding: 30px 20px;
+            }
+
+            .auth-required h3 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="loader" id="loader">
+        <div class="loader-logo">V<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <a href="#home" class="logo">VIGUO<span>.</span></a>
+
+        <nav class="nav" id="nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#pricing" class="nav-link">Pricing</a>
+            <a href="createaccount.html" class="nav-link account-link">Create Account</a>
+            <a href="login.html" class="nav-link">Login</a>
+            <a href="#contact" class="nav-link nav-cta">Let's Talk <span>↗</span></a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-glow glow-one"></div>
+            <div class="hero-glow glow-two"></div>
+
+            <div class="hero-content reveal">
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    CREATIVE DIGITAL AGENCY
+                </div>
+
+                <h1>
+                    We Build Digital
+                    <span class="gradient-text" id="typingText">Experiences.</span>
+                    That Move Your Business Forward.
+                </h1>
+
+                <p class="hero-description">
+                    Your business deserves more than just an online presence.
+                    We create beautiful, responsive and engaging digital
+                    experiences that help brands attract customers, build trust
+                    and grow with confidence.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Start a Project <span>↗</span></a>
+                    <a href="#portfolio" class="btn btn-secondary">Explore Our Work <span>→</span></a>
+                </div>
+
+                <div class="hero-note">
+                    <div class="avatar-stack">
+                        <span>V</span><span>D</span><span>C</span>
+                    </div>
+                    <p>Creative thinking. <strong>Meaningful results.</strong></p>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-top">
+                        <div class="window-dots"><i></i><i></i><i></i></div>
+                        <span>viguo.studio</span>
+                        <span class="live-label">● LIVE</span>
+                    </div>
+
+                    <div class="dashboard-body">
+                        <div class="dashboard-sidebar">
+                            <div class="side-logo">V.</div>
+                            <span class="side-active">⌂</span>
+                            <span>▦</span>
+                            <span>◈</span>
+                            <span>⚙</span>
+                        </div>
+
+                        <div class="dashboard-main">
+                            <div class="dash-heading">
+                                <div>
+                                    <small>MONDAY, DECEMBER 2026</small>
+                                    <h3>Good design. Better results.</h3>
+                                </div>
+                                <div class="profile-circle">V</div>
+                            </div>
+
+                            <div class="dash-highlight">
+                                <div>
+                                    <small>YOUR DIGITAL PRESENCE</small>
+                                    <h2>Built to stand out.</h2>
+                                    <p>Ideas transformed into experiences.</p>
+                                    <a href="#services">Explore services ↗</a>
+                                </div>
+                                <div class="dash-art">✳</div>
+                            </div>
+
+                            <div class="dash-stats">
+                                <div><small>Design</small><strong>01</strong><span>Creative</span></div>
+                                <div><small>Development</small><strong>02</strong><span>Responsive</span></div>
+                                <div><small>Growth</small><strong>03</strong><span>Strategic</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-card float-top">
+                    <span class="float-icon">✦</span>
+                    <div><strong>Creative Design</strong><small>Made with purpose</small></div>
+                </div>
+
+                <div class="floating-card float-bottom">
+                    <span class="float-icon purple">↗</span>
+                    <div><strong>Built for Growth</strong><small>Designed to perform</small></div>
+                </div>
+            </div>
+
+            <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+        </section>
+
+        <!-- TRUST -->
+        <section class="trust-strip">
+            <p>WE HELP BUSINESSES BUILD THEIR DIGITAL FUTURE</p>
+            <div class="trust-items">
+                <span>✳ Modern Design</span>
+                <span>⌘ Smart Development</span>
+                <span>◈ Brand Identity</span>
+                <span>↗ Digital Growth</span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <span class="section-tag">01 / WHO WE ARE</span>
+                <h2>Turning creative ideas into<br>
+                    <span class="gradient-text">digital experiences.</span>
+                </h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        Viguo Web Solutions is a creative digital agency
+                        focused on helping businesses establish a strong
+                        and memorable online presence.
+                    </p>
+                    <p>
+                        We combine modern design, technology and creative
+                        thinking to build websites and digital solutions
+                        that connect businesses with their audiences and
+                        create opportunities for growth.
+                    </p>
+                    <a href="#contact" class="text-link">Let's create something great ↗</a>
+                </div>
+
+                <div class="stats-grid reveal">
+                    <div class="stat-card">
+                        <strong class="counter" data-target="100">0</strong><span>+</span>
+                        <p>Creative Ideas</p>
+                    </div>
+                    <div class="stat-card">
+                        <strong class="counter" data-target="24">0</strong><span>/7</span>
+                        <p>Digital Presence</p>
+                    </div>
+                    <div class="stat-card">
+                        <strong class="counter" data-target="100">0</strong><span>%</span>
+                        <p>Commitment</p>
+                    </div>
+                    <div class="stat-card stat-dark">
+                        <strong>∞</strong>
+                        <p>Possibilities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section services-section" id="services">
+            <div class="section-heading center-heading reveal">
+                <span class="section-tag">02 / WHAT WE DO</span>
+                <h2>Digital solutions built<br>
+                    <span class="gradient-text">around your business.</span>
+                </h2>
+                <p>From your first website to a complete digital identity,
+                    we provide creative solutions that help your brand stand out.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon">⌘</div>
+                    <span class="card-number">01</span>
+                    <h3>Website Design</h3>
+                    <p>Beautiful, modern and user-friendly website designs that make a strong first impression.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">⟨/⟩</div>
+                    <span class="card-number">02</span>
+                    <h3>Web Development</h3>
+                    <p>Responsive and functional websites built with modern technologies and clean code.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">✳</div>
+                    <span class="card-number">03</span>
+                    <h3>Brand Identity</h3>
+                    <p>Distinctive visual identities that communicate your brand's personality and values.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">◈</div>
+                    <span class="card-number">04</span>
+                    <h3>E-commerce</h3>
+                    <p>Online stores that make it easier for customers to discover and purchase your products.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">⌁</div>
+                    <span class="card-number">05</span>
+                    <h3>Website Maintenance</h3>
+                    <p>Reliable updates, improvements and support to keep your website running smoothly.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon">↗</div>
+                    <span class="card-number">06</span>
+                    <h3>Digital Strategy</h3>
+                    <p>Practical digital solutions that help your business connect with the right audience.</p>
+                    <a href="#contact">Explore service ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- WHY US -->
+        <section class="section why-section">
+            <div class="why-visual reveal">
+                <div class="why-decoration">V.</div>
+                <div class="why-card">
+                    <span class="why-star">✳</span>
+                    <small>OUR APPROACH</small>
+                    <h3>Design with purpose.<br>Build with intention.</h3>
+                    <p>Every detail has a reason. Every project has a purpose.</p>
+                    <div class="why-card-line"></div>
+                    <span class="why-signature">VIGUO WEB SOLUTIONS</span>
+                </div>
+            </div>
+
+            <div class="why-content reveal">
+                <span class="section-tag">03 / WHY VIGUO</span>
+                <h2>More than a website.<br><span class="gradient-text">A better experience.</span></h2>
+                <p>
+                    We believe great digital experiences should do more
+                    than look attractive. They should solve problems,
+                    connect people and make businesses better.
+                </p>
+
+                <div class="why-list">
+                    <div><span>01</span><p><strong>Thoughtful design</strong><small>Every layout is created with your audience in mind.</small></p></div>
+                    <div><span>02</span><p><strong>Responsive development</strong><small>Your website works across phones, tablets and computers.</small></p></div>
+                    <div><span>03</span><p><strong>Clear communication</strong><small>We keep the process simple and collaborative.</small></p></div>
+                    <div><span>04</span><p><strong>Results-focused thinking</strong><small>We build with your business goals in mind.</small></p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section class="section portfolio-section" id="portfolio">
+            <div class="section-heading reveal">
+                <span class="section-tag">04 / SELECTED WORK</span>
+                <h2>Ideas brought<br><span class="gradient-text">to life.</span></h2>
+                <p>A look at the kind of digital experiences we love creating.</p>
+            </div>
+
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="brand">Branding</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <article class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-image nova-image">
+                        <div class="project-browser">
+                            <div class="project-browser-top"><i></i><i></i><i></i></div>
+                            <div class="nova-content">
+                                <span>NOVAVAULT</span>
+                                <h3>Your digital<br>security space.</h3>
+                                <p>Secure. Simple. Smart.</p>
+                                <div class="nova-button">Get started ↗</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <div><span>WEB DESIGN / UI</span><h3>NovaVault</h3></div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal" data-category="brand">
+                    <div class="portfolio-image brand-image">
+                        <div class="brand-art">
+                            <span>VIGUO</span>
+                            <div class="brand-symbol">✳</div>
+                            <small>IDENTITY / DESIGN / DIRECTION</small>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <div><span>BRANDING / IDENTITY</span><h3>Brand Identity</h3></div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+
+                <article class="portfolio-card reveal" data-category="business">
+                    <div class="portfolio-image business-image">
+                        <div class="shop-art">
+                            <span>YOUR BRAND.</span>
+                            <h3>Everything<br>in one place.</h3>
+                            <div class="shop-products"><i>✦</i><i>◈</i><i>✳</i></div>
+                            <small>DISCOVER MORE ↗</small>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <div><span>BUSINESS / E-COMMERCE</span><h3>Business Website</h3></div>
+                        <span class="project-arrow">↗</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section process-section">
+            <div class="section-heading center-heading reveal">
+                <span class="section-tag">05 / HOW WE WORK</span>
+                <h2>From first idea<br><span class="gradient-text">to final launch.</span></h2>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step reveal"><span>01</span><div>◉</div><h3>Discover</h3><p>We understand your business, audience and project goals.</p></div>
+                <div class="process-step reveal"><span>02</span><div>✳</div><h3>Design</h3><p>We develop the visual direction and experience for your project.</p></div>
+                <div class="process-step reveal"><span>03</span><div>⌘</div><h3>Develop</h3><p>We turn the approved design into a functional digital product.</p></div>
+                <div class="process-step reveal"><span>04</span><div>↗</div><h3>Deliver</h3><p>We test, refine and prepare your project for launch.</p></div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section testimonial-section">
+            <div class="section-heading reveal">
+                <span class="section-tag">06 / CLIENT STORIES</span>
+                <h2>Good work creates<br><span class="gradient-text">lasting impressions.</span></h2>
+            </div>
+
+            <div class="testimonial-box reveal">
+                <div class="quote-mark">“</div>
+                <div class="testimonial-content">
+                    <p id="testimonialText">A great digital experience starts with understanding what people need. That's the standard we aim to bring to every project.</p>
+                    <div class="testimonial-person">
+                        <div class="testimonial-avatar" id="testimonialAvatar">V</div>
+                        <div><strong id="testimonialName">Viguo Team</strong><small id="testimonialRole">Our approach to every project</small></div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button id="prevTestimonial" aria-label="Previous testimonial">←</button>
+                    <button id="nextTestimonial" aria-label="Next testimonial">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="section pricing-section" id="pricing">
+            <div class="section-heading center-heading reveal">
+                <span class="section-tag">07 / INVEST IN YOUR BRAND</span>
+                <h2>Simple packages.<br><span class="gradient-text">Meaningful value.</span></h2>
+                <p>Choose a starting point for your next digital project. Final pricing depends on your requirements.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <article class="price-card reveal">
+                    <span class="price-label">STARTER</span>
+                    <h3>Essential</h3>
+                    <p>For individuals and small businesses getting started online.</p>
+                    <div class="price">Custom <small>quote</small></div>
+                    <a href="#contact" class="btn btn-secondary">Discuss Project ↗</a>
+                    <ul><li>✓ Modern website design</li><li>✓ Mobile responsive layout</li><li>✓ Essential pages</li><li>✓ Contact section</li></ul>
+                </article>
+
+                <article class="price-card featured-price reveal">
+                    <span class="popular-label">POPULAR CHOICE</span>
+                    <span class="price-label">GROWTH</span>
+                    <h3>Professional</h3>
+                    <p>For growing businesses ready to improve their online presence.</p>
+                    <div class="price">Custom <small>quote</small></div>
+                    <a href="#contact" class="btn btn-primary">Discuss Project ↗</a>
+                    <ul><li>✓ Everything in Essential</li><li>✓ Advanced page layouts</li><li>✓ Interactive features</li><li>✓ Enhanced user experience</li></ul>
+                </article>
+
+                <article class="price-card reveal">
+                    <span class="price-label">ADVANCED</span>
+                    <h3>Custom</h3>
+                    <p>For ambitious projects that need tailored digital solutions.</p>
+                    <div class="price">Custom <small>quote</small></div>
+                    <a href="#contact" class="btn btn-secondary">Discuss Project ↗</a>
+                    <ul><li>✓ Custom functionality</li><li>✓ E-commerce options</li><li>✓ Advanced integrations</li><li>✓ Project-specific support</li></ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq-section">
+            <div class="section-heading reveal">
+                <span class="section-tag">08 / QUESTIONS</span>
+                <h2>Things you might<br><span class="gradient-text">want to know.</span></h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-question">What services does Viguo offer? <span>+</span></button>
+                    <div class="faq-answer"><p>We offer website design, web development, branding, e-commerce solutions, website maintenance and digital strategy.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">How long does a website take? <span>+</span></button>
+                    <div class="faq-answer"><p>It depends on the size and complexity of the project. A simple website may take less time than a larger custom platform.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Will my website work on mobile phones? <span>+</span></button>
+                    <div class="faq-answer"><p>Yes. We design responsive websites that adapt to mobile phones, tablets and desktop screens.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">How do I get started? <span>+</span></button>
+                    <div class="faq-answer"><p>Create an account or log in, then send us a message through the contact section to discuss your project.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-grid">
+
+                <div class="contact-content reveal">
+                    <span class="section-tag">09 / LET'S CONNECT</span>
+
+                    <h2>Ready to take your<br>
+                        <span class="gradient-text">business further?</span>
+                    </h2>
+
+                    <p>
+                        Every great digital project starts with an idea.
+                        Create an account or log in to tell us what you have in mind.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <small>EMAIL</small>
+                            <strong>hello@viguowebsolutions.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>↗</span>
+                        <div>
+                            <small>PROJECT ENQUIRIES</small>
+                            <strong>Let's discuss your next project</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LOCKED FORM MESSAGE -->
+                <div class="auth-required reveal" id="authRequired">
+                    <div class="lock-icon">🔒</div>
+
+                    <span class="section-tag">CLIENT ACCESS</span>
+
+                    <h3>Welcome to Viguo.</h3>
+
+                    <p>
+                        You need a Viguo client account before you can
+                        submit a project enquiry. Create an account
+                        or log in to continue.
+                    </p>
+
+                    <a href="createaccount.html" class="btn btn-primary">
+                        Create Account <span>↗</span>
+                    </a>
+
+                    <p class="login-prompt">
+                        Already have an account?
+                        <a href="login.html">Log in here</a>
+                    </p>
+                </div>
+
+                <!-- CONTACT FORM -->
+                <form class="contact-form reveal" id="contactForm" hidden>
+                    <h3>Tell us about your project.</h3>
+                    <p>Fill in the details and we'll be ready to talk.</p>
+
+                    <label for="contactName">Your name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name" required>
+
+                    <label for="contactEmail">Email address</label>
+                    <input type="email" id="contactEmail" placeholder="you@example.com" required>
+
+                    <label for="contactService">What do you need?</label>
+                    <select id="contactService" required>
+                        <option value="">Select a service</option>
+                        <option>Website Design</option>
+                        <option>Web Development</option>
+                        <option>Brand Identity</option>
+                        <option>E-commerce</option>
+                        <option>Website Maintenance</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label for="contactMessage">Tell us about your project</label>
+                    <textarea id="contactMessage" rows="4" maxlength="500" placeholder="A little about your idea..." required></textarea>
+
+                    <div class="form-bottom">
+                        <small><span id="charCount">0</span>/500 characters</small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">
+                        Send Enquiry <span>↗</span>
+                    </button>
+
+                    <p class="form-message" id="formMessage"></p>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta reveal">
+            <div class="cta-glow"></div>
+            <span>HAVE AN IDEA?</span>
+            <h2>Let's make something<br><span>remarkable.</span></h2>
+            <p>Your next big digital move starts here.</p>
+            <a href="#contact" class="btn btn-light">Start a Conversation ↗</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="logo footer-logo">VIGUO<span>.</span></a>
+                <p>Creative thinking. Digital experiences.<br>Solutions built for growth.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <strong>EXPLORE</strong>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                </div>
+
+                <div>
+                    <strong>CONNECT</strong>
+                    <a href="#contact">Contact</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="createaccount.html">Create Account</a>
+                    <a href="login.html">Login</a>
+                    <a href="#home">Back to top ↑</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> Viguo Web Solutions. All rights reserved.</span>
+            <span>Designed with purpose. Built with passion.</span>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+    <!-- TEMPORARY FRONTEND ACCOUNT CHECK -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const authRequired = document.getElementById("authRequired");
+            const contactForm = document.getElementById("contactForm");
+
+            if (!authRequired || !contactForm) return;
+
+            function updateContactAccess() {
+                const currentUser = localStorage.getItem("viguo_current_user");
+
+                if (currentUser) {
+                    authRequired.style.display = "none";
+                    contactForm.hidden = false;
+                } else {
+                    authRequired.style.display = "flex";
+                    contactForm.hidden = true;
+                }
+            }
+
+            updateContactAccess();
+        });
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
